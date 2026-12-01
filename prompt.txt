@@ -1,0 +1,14 @@
+Build the strongest checkers engine in 4,096 bytes of Python 3.13 stdlib for
+make.fun tiny-checkers-01-run-20261201 ($250, free, deadline 2026-12-08T04:00Z).
+
+8x8 English draughts (OpenSpiel dialect). Env at MAKEFUN_ENV_URL: POST /game,
+/move {"game","move"} (c3d4, a3c5e7). 360 s per trial, 10 s per move.
+Deterministic: fixed node budget, never a clock, no randomness, no model calls.
+
+Bitboard alpha-beta + iterative deepening + transposition table +
+capture-first ordering + quiescence + material/PST eval. Beat the house
+baseline (checkers-lite port, depth 7) by a clear Elo margin. Verify with
+the kit env + scorer on trial-0; record Elo, W/D/L, thinking time.
+
+Package: main.py (<=4096 B), LICENSE, README.md (3 live make.fun badges
+first), TEST_RESULTS.md, prompt.txt, .makefun/owner.json. Repo <=8192 B.
