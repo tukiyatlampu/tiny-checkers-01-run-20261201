@@ -31,3 +31,4 @@ Startpos 60,005 nodes / 1.33 s = 44,950 nps. Middlegame ~67k nps.
 Pass 1: 66/100 (king-circuit bug + TT mate-score issue, both fixed).
 Pass 2: **78/100** (fixes verified sound; remaining: no 400-ply
 horizon, no killers, HTTP retry).
+LICENSE: SPDX-only (SPDX-License-Identifier: MIT) — minimal form to fit the 8192-byte repo cap; full MIT text omitted deliberately.
